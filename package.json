@@ -1,0 +1,62 @@
+{
+  "name": "proto-ift",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Prototype Cost-Aware Desk Survey Engine (data sintetis + graph nyata OSM)",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "node --import tsx --test \"src/**/*.test.ts\"",
+    "validate": "tsx scripts/validate-engine.ts",
+    "gen:roadgraph": "tsx scripts/build-road-graph.ts",
+    "gen:backbone": "tsx scripts/build-backbone.ts",
+    "gen:constraints": "tsx scripts/build-constraints.ts",
+    "gen:all": "npm run gen:roadgraph && npm run gen:constraints && npm run gen:backbone"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.2.0",
+    "clsx": "^2.1.1",
+    "comlink": "^4.4.2",
+    "flatbush": "^4.6.2",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.544.0",
+    "ml-kmeans": "^6.0.0",
+    "ngraph.graph": "^20.1.2",
+    "ngraph.path": "^1.6.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-leaflet": "^5.0.0",
+    "recharts": "^2.15.4",
+    "tailwind-merge": "^3.5.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/geojson": "^7946.0.16",
+    "@types/leaflet": "^1.9.21",
+    "@types/node": "^24.12.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/seedrandom": "^3.0.8",
+    "@vitejs/plugin-react": "^6.0.1",
+    "autoprefixer": "^10.5.0",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.5.0",
+    "p-limit": "^6.2.0",
+    "postcss": "^8.5.10",
+    "seedrandom": "^3.0.5",
+    "tailwindcss": "^3.4.15",
+    "tsx": "^4.21.0",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.58.2",
+    "vite": "^8.0.9"
+  }
+}
